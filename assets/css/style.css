@@ -1,0 +1,19 @@
+div{
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid rgb(136, 0, 255);
+  border-radius: 10px;
+}
+label,
+input,
+button,
+p {
+  margin-bottom: 10px;
+}
+button{
+  background-color: #1d1d1d;
+  color: #fff;
+  border-radius: 8px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
