@@ -1,7 +1,12 @@
+body{
+  background-color: #1d1d1d;
+  color: #f2f2f2;
+}
 div{
   margin: 10px;
   padding: 10px;
-  border: 1px solid rgb(136, 0, 255);
+  background-color: #252525;
+  border: 1px solid #8800ff;
   border-radius: 10px;
 }
 label,
@@ -11,9 +16,12 @@ p {
   margin-bottom: 10px;
 }
 button{
-  background-color: #1d1d1d;
+  background-color: #8800ff;
   color: #fff;
   border-radius: 8px;
   padding: 5px 15px;
   cursor: pointer;
+}
+input{
+  border-radius: 5px;
 }
